@@ -1307,7 +1307,35 @@
       body { background: #fff !important; }
       .card { border: none !important; box-shadow: none !important; }
     }
-  </style>
+  
+    /* === V3 DEEP OVERHAUL: STORYBOOK TACTILE STAGE + FEVER x2 MODE === */
+    body.v3-fever-on #sortArena {
+      box-shadow: inset 0 0 0 4px #F59E0B, 0 0 36px rgba(245, 158, 11, 0.45) !important;
+      transition: box-shadow .25s ease;
+    }
+    .sort-card, .bin-btn, .loc-card, .btn {
+      border-bottom-width: 4px !important;
+      transition: transform .15s cubic-bezier(.34,1.56,.64,1), box-shadow .15s !important;
+    }
+    .bin-btn:active, .btn:active { transform: translateY(2px) scale(0.96) !important; }
+    #v3-fever-pill {
+      position: fixed; top: 68px; left: 50%; transform: translateX(-50%); z-index: 9990;
+      background: linear-gradient(135deg, #F59E0B, #EA580C); color: #FFF;
+      padding: 7px 16px; border-radius: 999px; font-weight: 900; font-size: 13px;
+      border: 2px solid #FEF08A; box-shadow: 0 10px 24px rgba(234,88,12,0.45);
+      display: none; pointer-events: none;
+    }
+    .v3-float-pop {
+      position: fixed; z-index: 9995; pointer-events: none;
+      font-weight: 900; font-size: 20px; color: #F59E0B;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.35);
+      animation: v3FloatUp .85s ease-out forwards;
+    }
+    @keyframes v3FloatUp {
+      0% { transform: translate(-50%, 0) scale(0.8); opacity: 1; }
+      100% { transform: translate(-50%, -68px) scale(1.25); opacity: 0; }
+    }
+    </style>
 
   <!-- SEO & Structured Data (Auto-Optimized) -->
   <meta name="robots" content="index, follow">
@@ -1336,118 +1364,6 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:title" content="Game Al Muttaqin Kids V2 — Petualangan Adab & Doa Harian" />
   <meta name="twitter:description" content="Petualangan edukasi Islam interaktif seri ke-2 dengan tantangan adab, doa harian, dan kuis ceria santri." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style id="v3-core-art-direction">
-
-/* === V3 CORE OVERHAUL: HAND-CRAFTED ADVENTURE ATLAS (PETUALANGAN KAMPUNG) === */
-:root {
-  --cream: #F4EAD5 !important;
-  --cream-deep: #E8D9BA !important;
-  --card: #FFFDF7 !important;
-  --emerald: #134E3A !important;
-  --emerald-deep: #0C3527 !important;
-  --emerald-soft: #DFEFE7 !important;
-  --gold: #D98A1A !important;
-  --gold-sand: #C97A12 !important;
-  --gold-soft: #FDEEC7 !important;
-  --sky: #2A7EA6 !important;
-  --sky-soft: #E0F1F8 !important;
-  --pink: #C85A32 !important;
-  --pink-soft: #FCE8E0 !important;
-  --ink: #172B22 !important;
-  --muted: #52635B !important;
-  --border: #172B22 !important;
-}
-body {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
-  background-color: #F4EAD5 !important;
-  background-image:
-    radial-gradient(circle at 80% 12%, rgba(217, 138, 26, 0.14) 0%, transparent 40%),
-    radial-gradient(circle at 12% 88%, rgba(19, 78, 58, 0.10) 0%, transparent 45%),
-    repeating-radial-gradient(circle at 50% 50%, transparent 0, transparent 44px, rgba(23, 43, 34, 0.035) 45px, transparent 46px) !important;
-  color: #172B22 !important;
-}
-h1, h2, h3, .brand-name, .section-title, .hero-h1, .btn, .nav-tab {
-  font-family: 'Baloo 2', 'Plus Jakarta Sans', sans-serif !important;
-}
-.topbar {
-  background: #FFFDF7 !important;
-  border: 2.5px solid #172B22 !important;
-  border-radius: 16px !important;
-  box-shadow: 5px 5px 0 #172B22 !important;
-}
-.seed-pill {
-  background: #FDEEC7 !important;
-  border: 2px solid #172B22 !important;
-  color: #172B22 !important;
-  box-shadow: 2px 2px 0 #172B22 !important;
-}
-.hud-btn, .nav-tab {
-  background: #FFFDF7 !important;
-  color: #172B22 !important;
-  border: 2px solid #172B22 !important;
-  border-radius: 12px !important;
-  box-shadow: 3px 3px 0 #172B22 !important;
-  font-weight: 700 !important;
-  transition: transform 0.12s ease, box-shadow 0.12s ease !important;
-}
-.hud-btn:hover, .nav-tab:hover {
-  transform: translate(-1px, -1px) !important;
-  box-shadow: 4px 4px 0 #172B22 !important;
-}
-.hud-btn:active, .nav-tab:active {
-  transform: translate(2px, 2px) !important;
-  box-shadow: 1px 1px 0 #172B22 !important;
-}
-.nav-tab.active {
-  background: #134E3A !important;
-  color: #FFFDF7 !important;
-  box-shadow: 3px 3px 0 #D98A1A !important;
-}
-.card, .hero-banner, .modal-card, .modal-box {
-  border: 2.5px solid #172B22 !important;
-  border-radius: 18px !important;
-  box-shadow: 6px 6px 0 #172B22 !important;
-}
-.hero-kicker, .pill-badge {
-  border: 1.5px solid #172B22 !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-.btn {
-  border: 2.5px solid #172B22 !important;
-  border-radius: 14px !important;
-  box-shadow: 4px 4px 0 #172B22 !important;
-  font-weight: 800 !important;
-  transition: transform 0.12s ease, box-shadow 0.12s ease !important;
-}
-.btn:hover {
-  transform: translate(-1.5px, -1.5px) !important;
-  box-shadow: 5.5px 5.5px 0 #172B22 !important;
-}
-.btn:active {
-  transform: translate(2.5px, 2.5px) !important;
-  box-shadow: 1.5px 1.5px 0 #172B22 !important;
-}
-.btn-gold {
-  background: #F4B942 !important;
-  color: #172B22 !important;
-}
-.btn-emerald {
-  background: #134E3A !important;
-  color: #FFFDF7 !important;
-}
-.hero-mascot-card {
-  background: #FFFDF7 !important;
-  border: 2.5px solid #172B22 !important;
-  box-shadow: 5px 5px 0 #C85A32 !important;
-}
-
-  </style>
 </head>
 <body>
   <canvas id="confettiCanvas"></canvas>
@@ -3400,78 +3316,74 @@ h1, h2, h3, .brand-name, .section-title, .hero-h1, .btn, .nav-tab {
    title="Kembali ke Portal Al Muttaqin Kids">← Portal Kids</a>
 
 
-<!-- === V3 DIEGETIC CARTRIDGE SWITCHER + TACTILE MICRO-AUDIO === -->
+    <div id="v3-fever-pill">🔥 MODE DEMAM KEBAIKAN (2x BENIH!)</div>
+    <script>
+    (function(){
+      function spawnPop(txt) {
+        var el = document.createElement('div');
+        el.className = 'v3-float-pop';
+        el.textContent = txt;
+        el.style.left = '50%'; el.style.top = '45%';
+        document.body.appendChild(el);
+        setTimeout(function(){ el.remove(); }, 880);
+      }
+      if (typeof window.chooseSort === 'function') {
+        var origChoose = window.chooseSort;
+        window.chooseSort = function(side) {
+          var prevCombo = (document.getElementById('sortCombo') || {}).textContent || '';
+          origChoose.apply(this, arguments);
+          setTimeout(function(){
+            var curText = (document.getElementById('sortCombo') || {}).textContent || '';
+            var m = curText.match(/\d+/);
+            var c = m ? parseInt(m[0], 10) : 0;
+            var fp = document.getElementById('v3-fever-pill');
+            if (c >= 3) {
+              document.body.classList.add('v3-fever-on');
+              if (fp) { fp.style.display = 'block'; fp.textContent = '🔥 FEVER COMBO x' + c + ' (BONUS BENIH!)'; }
+              spawnPop('🔥 +BONUS x' + c);
+              if (typeof window.addSeeds === 'function') window.addSeeds(2);
+            } else {
+              document.body.classList.remove('v3-fever-on');
+              if (fp) fp.style.display = 'none';
+              if (c > 0 && curText !== prevCombo) spawnPop('✨ Mantap!');
+            }
+          }, 40);
+        };
+      }
+      // Keyboard fast-play support (ArrowLeft / ArrowRight)
+      window.addEventListener('keydown', function(e){
+        var v = document.getElementById('view-sortir');
+        if (!v || v.style.display === 'none' || !v.classList.contains('active')) return;
+        if (e.key === 'ArrowLeft') { var b = document.getElementById('binLeftBtn'); if (b) b.click(); }
+        if (e.key === 'ArrowRight') { var b = document.getElementById('binRightBtn'); if (b) b.click(); }
+      });
+    })();
+    </script>
+<!-- AL-MUTTAQIN ARCADE SWITCHER -->
 <style>
-#amq-cartridge-v3 {
-  position: fixed; bottom:14px;right:14px; z-index: 99990;
-  font-family: system-ui, -apple-system, sans-serif;
-}
-#amq-cart-btn {
-  display: inline-flex; align-items: center; gap: 7px;
-  padding: 8px 14px; border-radius: 999px;
-  background: #172B22; color: #FFFDF7; border: 2px solid #F4B942;
-  box-shadow: 4px 4px 0 #C85A32; cursor: pointer;
-  font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-  transition: transform 0.15s ease;
-}
-#amq-cart-btn:hover { transform: translateY(-2px); }
-#amq-cart-tray {
-  display: none; flex-direction: column; gap: 6px;
-  margin-bottom: 8px; padding: 10px; min-width: 190px;
-  background: #172B22; color: #FFFDF7; border: 2px solid #F4B942;
-  border-radius: 16px; box-shadow: 4px 4px 0 #C85A32;
-}
-#amq-cart-tray.open { display: flex; }
-#amq-cart-tray a {
-  display: block; padding: 8px 11px; border-radius: 10px;
-  color: #FFFDF7; text-decoration: none; font-size: 12px; font-weight: 600;
-  border: 1px solid rgba(255,255,255,0.14); transition: background 0.15s ease;
-}
-#amq-cart-tray a:hover { background: rgba(255,255,255,0.12); }
-#amq-cart-tray .amq-portal-link {
-  margin-top: 4px; background: #F4B942; color: #111; font-weight: 800; text-align: center; border: none;
-}
+#am-arc-dock{position:fixed;bottom:14px;left:14px;z-index:99999;font-family:'Plus Jakarta Sans','Nunito',system-ui,sans-serif;}
+#am-arc-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(20,33,27,0.88);color:#FDFBF5;border:2px solid rgba(246,200,76,0.65);font-size:11px;font-weight:800;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.28);backdrop-filter:blur(8px);transition:transform .15s;}
+#am-arc-btn:active{transform:scale(0.95);}
+#am-arc-menu{display:none;position:absolute;bottom:44px;left:0;width:230px;background:#14211B;border:2px solid #F6C84C;border-radius:16px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,0.45);}
+#am-arc-menu.open{display:block;}
+#am-arc-menu a{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:10px;color:#F7F3E7;text-decoration:none;font-size:12px;font-weight:700;transition:background .15s;}
+#am-arc-menu a:hover{background:rgba(246,200,76,0.18);}
+#am-arc-menu a.cur{background:rgba(246,200,76,0.28);color:#FDE68A;}
+#am-arc-menu .sep{height:1px;background:rgba(255,255,255,0.12);margin:6px 4px;}
+@media(max-width:640px){#am-arc-dock{top:10px;left:10px;bottom:auto;}#am-arc-menu{top:40px;bottom:auto;}}
 </style>
-<div id="amq-cartridge-v3" aria-label="Pindah Kaset Game Al-Muttaqin">
-  <div id="amq-cart-tray" role="menu">
-    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" style="">Heartopia 3D</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" style="">3D Super Hub</a><a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" style="border-color:#F4B942;color:#F4B942;font-weight:800;">Petualangan • AKTIF</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" style="">Jejak Kebaikan</a>
-    <a class="amq-portal-link" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">← Portal Kids</a>
+<div id="am-arc-dock">
+  <button id="am-arc-btn" type="button" onclick="document.getElementById('am-arc-menu').classList.toggle('open')">🎮 ARCADE</button>
+  <div id="am-arc-menu">
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" class=""><span>🏡 Heartopia 3D</span><span>V4</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" class=""><span>🚴 3D Super Hub</span><span>V3</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" class="cur"><span>🧭 Petualangan Kampung</span><span>V2</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" class=""><span>📖 Jejak Kebaikan</span><span>V1</span></a>
+    <div class="sep"></div>
+    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Kids/"><span>🧸 Portal Kids</span><span>↗</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/"><span>🕌 Portal Induk</span><span>↗</span></a>
   </div>
-  <button id="amq-cart-btn" type="button" aria-expanded="false" onclick="var t=document.getElementById('amq-cart-tray');var o=t.classList.toggle('open');this.setAttribute('aria-expanded',o);">
-    <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#F4B942;"></span>
-    KASET GAME
-  </button>
 </div>
-<script>
-(function(){
-  var ctx = null;
-  var kind = "paper";
-  function playTap(){
-    try {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      if(!AC) return;
-      if(!ctx) ctx = new AC();
-      if(ctx.state === 'suspended') ctx.resume();
-      var o = ctx.createOscillator();
-      var g = ctx.createGain();
-      var now = ctx.currentTime;
-      if(kind === 'wood'){ o.type='triangle'; o.frequency.setValueAtTime(520, now); o.frequency.exponentialRampToValueAtTime(240, now+0.045); }
-      else if(kind === 'synth'){ o.type='sine'; o.frequency.setValueAtTime(740, now); o.frequency.exponentialRampToValueAtTime(1120, now+0.055); }
-      else if(kind === 'paper'){ o.type='triangle'; o.frequency.setValueAtTime(340, now); o.frequency.exponentialRampToValueAtTime(180, now+0.04); }
-      else { o.type='sine'; o.frequency.setValueAtTime(587.3, now); o.frequency.exponentialRampToValueAtTime(880, now+0.07); }
-      g.gain.setValueAtTime(0.035, now);
-      g.gain.exponentialRampToValueAtTime(0.0008, now+0.075);
-      o.connect(g); g.connect(ctx.destination);
-      o.start(now); o.stop(now+0.08);
-    } catch(e){}
-  }
-  document.addEventListener('click', function(e){
-    if(e.target && e.target.closest && e.target.closest('button, .btn, .hud-btn, .dock-btn, .tp-btn, .nav-tab, .q-tab')){
-      playTap();
-    }
-  }, true);
-})();
-</script>
 
 </body>
 </html>
