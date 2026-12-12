@@ -6,14 +6,24 @@
   <meta name="theme-color" content="#0B6B3A" />
   <meta name="description" content="Al Muttaqin Kids — Petualangan Kampung Al-Muttaqin v5.0. Game edukasi interaktif ramah anak dari Majelis Ta'lim Al Muttaqin: Peta Kampung 3D, Jejak Kebaikan, 6 Klaster Kurikulum, Studio Hijaiyah Kak Zahra, dan Ujian Bintang MUMTAZ!" />
   <title>Al Muttaqin Kids V2.5 — Petualangan Kampung Al-Muttaqin (Seri Game #2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Noto+Naskh+Arabic:wght@600;700&family=Nunito:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Scheherazade+New:wght@600;700&display=swap" rel="stylesheet" />
+
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/png" href="assets/icon-512.png" />
   <link rel="apple-touch-icon" href="assets/icon-512.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600;700&family=Nunito:wght@600;700;800;900&family=Scheherazade+New:wght@600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
+
+
+<style id="al-muttaqin-6layer-css">
+@layer base, theme, dock, responsive;
+
+:root {
+  --sp-focus-ring: #125A3E;
+}
+
+@layer base {
+:root {
       --cream: #F8F4E6;
       --cream-deep: #EFE7D1;
       --card: #FFFFFF;
@@ -1300,48 +1310,16 @@
       line-height: 1.5;
     }
 
-    .hidden { display: none !important; }
+    .hidden { display: none; }
 
     @media print {
-      .topbar, .nav-tabs, .footer, .no-print { display: none !important; }
-      body { background: #fff !important; }
-      .card { border: none !important; box-shadow: none !important; }
+      .topbar, .nav-tabs, .footer, .no-print { display: none; }
+      body { background: #fff; }
+      .card { border: none; box-shadow: none; }
     }
-  </style>
-
-  <!-- SEO & Structured Data (Auto-Optimized) -->
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/">
-  <meta property="og:title" content="Game Al Muttaqin Kids V2 — Petualangan Adab & Doa Harian">
-  <meta property="og:description" content="Petualangan edukasi Islam interaktif seri ke-2 dengan tantangan adab, doa harian, dan kuis ceria santri.">
-  <meta property="og:url" content="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="id_ID">
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "VideoGame",
-  "name": "Game Al Muttaqin Kids V2",
-  "url": "https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/",
-  "genre": "Educational",
-  "playMode": "SinglePlayer",
-  "applicationCategory": "Game"
 }
-  </script>
-  <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/og-image.jpg?v=20261211" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/og-image.jpg?v=20261211" />
-  <meta property="og:site_name" content="Al Muttaqin Kids — Majelis Ta'lim Al Muttaqin" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:title" content="Game Al Muttaqin Kids V2 — Petualangan Adab & Doa Harian" />
-  <meta name="twitter:description" content="Petualangan edukasi Islam interaktif seri ke-2 dengan tantangan adab, doa harian, dan kuis ceria santri." />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<style id="spv2-radical-dna-v2">
-
+@layer theme {
 /* === NATIVE ARCADE SWITCHER BASE === */
 #sp-arcade-dock { position: fixed; z-index: 99980; }
 #sp-arcade-fab {
@@ -1374,151 +1352,151 @@
    Sunlit Parchment #FBF5E6 • Deep Pine #143A2E • Terracotta Compass #C8553D • Brass Ochre #D68C16 • River Teal #1D788A
    ========================================================================== */
 :root {
-  --cream: #FBF5E6 !important;
-  --cream-deep: #F1E6CC !important;
-  --card: #FFFDF7 !important;
-  --emerald: #143A2E !important;
-  --emerald-deep: #0E2920 !important;
-  --emerald-soft: #E4F0EB !important;
-  --gold: #D68C16 !important;
-  --gold-sand: #E6AD42 !important;
-  --gold-soft: #FDF1D2 !important;
-  --sky: #1D788A !important;
-  --sky-soft: #E2F1F4 !important;
-  --ink: #142B23 !important;
-  --muted: #52665E !important;
-  --danger: #C8553D !important;
-  --border: #143A2E !important;
+  --cream: #FBF5E6;
+  --cream-deep: #F1E6CC;
+  --card: #FFFDF7;
+  --emerald: #143A2E;
+  --emerald-deep: #0E2920;
+  --emerald-soft: #E4F0EB;
+  --gold: #D68C16;
+  --gold-sand: #E6AD42;
+  --gold-soft: #FDF1D2;
+  --sky: #1D788A;
+  --sky-soft: #E2F1F4;
+  --ink: #142B23;
+  --muted: #52665E;
+  --danger: #C8553D;
+  --border: #143A2E;
 }
 
 html, body {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
-  background-color: #FBF5E6 !important;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #FBF5E6;
   background-image:
     radial-gradient(rgba(20, 58, 46, 0.11) 1px, transparent 1px),
-    linear-gradient(180deg, #FBF5E6 0%, #F4E9D2 100%) !important;
-  background-size: 24px 24px, 100% 100% !important;
-  color: #142B23 !important;
+    linear-gradient(180deg, #FBF5E6 0%, #F4E9D2 100%);
+  background-size: 24px 24px, 100% 100%;
+  color: #142B23;
   overflow-x: hidden;
 }
 h1, h2, h3, .brand-name, .section-title, .hero-h1 {
-  font-family: 'Fraunces', Georgia, serif !important;
+  font-family: 'Fraunces', Georgia, serif;
   letter-spacing: -0.02em;
 }
 
 /* Topbar: Field-Guide Masthead */
 .topbar {
-  background: #FFFDF7 !important;
-  border: 2px solid #143A2E !important;
-  border-bottom: 5px solid #143A2E !important;
-  border-radius: 16px !important;
-  box-shadow: 0 8px 20px rgba(20,58,46,0.08) !important;
+  background: #FFFDF7;
+  border: 2px solid #143A2E;
+  border-bottom: 5px solid #143A2E;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(20,58,46,0.08);
 }
-.brand-name { color: #143A2E !important; font-weight: 800 !important; }
-.brand-org { color: #C8553D !important; font-weight: 800 !important; text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px !important; }
+.brand-name { color: #143A2E; font-weight: 800; }
+.brand-org { color: #C8553D; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px; }
 .seed-pill {
-  background: #FDF1D2 !important;
-  color: #143A2E !important;
-  border: 2px solid #143A2E !important;
-  border-radius: 10px !important;
-  font-weight: 800 !important;
+  background: #FDF1D2;
+  color: #143A2E;
+  border: 2px solid #143A2E;
+  border-radius: 10px;
+  font-weight: 800;
 }
 .hud-btn {
-  background: #FBF5E6 !important;
-  color: #143A2E !important;
-  border: 2px solid #143A2E !important;
-  border-radius: 10px !important;
-  font-weight: 700 !important;
+  background: #FBF5E6;
+  color: #143A2E;
+  border: 2px solid #143A2E;
+  border-radius: 10px;
+  font-weight: 700;
 }
-.hud-btn:hover { background: #143A2E !important; color: #FBF5E6 !important; }
+.hud-btn:hover { background: #143A2E; color: #FBF5E6; }
 
 /* Nav Tabs: Expedition Index Bookmarks */
-.nav-tabs { gap: 8px !important; }
+.nav-tabs { gap: 8px; }
 .nav-tab {
-  background: #F1E6CC !important;
-  color: #143A2E !important;
-  border: 2px solid #143A2E !important;
-  border-radius: 12px 12px 4px 4px !important;
-  font-weight: 800 !important;
-  box-shadow: 0 3px 0 #143A2E !important;
+  background: #F1E6CC;
+  color: #143A2E;
+  border: 2px solid #143A2E;
+  border-radius: 12px 12px 4px 4px;
+  font-weight: 800;
+  box-shadow: 0 3px 0 #143A2E;
 }
-.nav-tab:hover { background: #FDF1D2 !important; }
+.nav-tab:hover { background: #FDF1D2; }
 .nav-tab.active {
-  background: #C8553D !important;
-  color: #FFFDF7 !important;
-  border-color: #143A2E !important;
-  box-shadow: 0 3px 0 #143A2E !important;
+  background: #C8553D;
+  color: #FFFDF7;
+  border-color: #143A2E;
+  box-shadow: 0 3px 0 #143A2E;
 }
 
 /* Hero Banner: Expedition Atlas Cover */
 .hero-banner {
-  border: 3px solid #143A2E !important;
-  border-radius: 20px !important;
-  box-shadow: 8px 8px 0 #143A2E !important;
+  border: 3px solid #143A2E;
+  border-radius: 20px;
+  box-shadow: 8px 8px 0 #143A2E;
 }
 .hero-scrim {
-  background: linear-gradient(105deg, rgba(14,41,32,0.92) 0%, rgba(20,58,46,0.78) 58%, rgba(200,85,61,0.34) 100%) !important;
+  background: linear-gradient(105deg, rgba(14,41,32,0.92) 0%, rgba(20,58,46,0.78) 58%, rgba(200,85,61,0.34) 100%);
 }
 .hero-kicker {
-  background: #C8553D !important;
-  color: #FFFDF7 !important;
-  border: 1.5px solid #FBF5E6 !important;
-  border-radius: 6px !important;
+  background: #C8553D;
+  color: #FFFDF7;
+  border: 1.5px solid #FBF5E6;
+  border-radius: 6px;
   letter-spacing: 0.08em;
 }
 .hero-mascot-card {
-  background: #FFFDF7 !important;
-  color: #142B23 !important;
-  border: 2.5px solid #143A2E !important;
-  border-radius: 14px !important;
-  box-shadow: 5px 5px 0 #D68C16 !important;
+  background: #FFFDF7;
+  color: #142B23;
+  border: 2.5px solid #143A2E;
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 #D68C16;
   transform: rotate(1deg);
 }
-.hero-mascot-quote { color: #142B23 !important; }
+.hero-mascot-quote { color: #142B23; }
 
 /* Field Cards, Map Stage & Character Polaroids */
 .card {
-  background: #FFFDF7 !important;
-  border: 2px solid #143A2E !important;
-  border-radius: 18px !important;
-  box-shadow: 5px 5px 0 rgba(20,58,46,0.16) !important;
+  background: #FFFDF7;
+  border: 2px solid #143A2E;
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 rgba(20,58,46,0.16);
 }
 .map-stage {
-  border: 3px solid #143A2E !important;
-  border-radius: 16px !important;
-  box-shadow: inset 0 0 0 4px #FBF5E6 !important;
+  border: 3px solid #143A2E;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 4px #FBF5E6;
 }
 .loc-card, .char-card {
-  background: #FBF5E6 !important;
-  border: 2px solid #143A2E !important;
-  border-radius: 14px !important;
-  box-shadow: 3px 3px 0 #143A2E !important;
+  background: #FBF5E6;
+  border: 2px solid #143A2E;
+  border-radius: 14px;
+  box-shadow: 3px 3px 0 #143A2E;
 }
 .loc-card:hover, .char-card:hover {
-  transform: translate(-2px, -2px) !important;
-  box-shadow: 5px 5px 0 #C8553D !important;
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 #C8553D;
 }
 
 /* Buttons: Compass Brass & Pine Ink */
 .btn {
-  border: 2px solid #143A2E !important;
-  border-radius: 11px !important;
-  box-shadow: 0 4px 0 #143A2E !important;
-  font-weight: 800 !important;
+  border: 2px solid #143A2E;
+  border-radius: 11px;
+  box-shadow: 0 4px 0 #143A2E;
+  font-weight: 800;
 }
-.btn:active { transform: translateY(3px) !important; box-shadow: 0 1px 0 #143A2E !important; }
-.btn-gold { background: #D68C16 !important; color: #FFFDF7 !important; }
-.btn-emerald { background: #143A2E !important; color: #FBF5E6 !important; }
-.btn-ghost { background: #FFFDF7 !important; color: #143A2E !important; }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #143A2E; }
+.btn-gold { background: #D68C16; color: #FFFDF7; }
+.btn-emerald { background: #143A2E; color: #FBF5E6; }
+.btn-ghost { background: #FFFDF7; color: #143A2E; }
 
 /* Rapor MUMTAZ: Official Framed Expedition Certificate */
 #examRaporPane {
-  background: #FFFDF7 !important;
-  border: 4px double #143A2E !important;
+  background: #FFFDF7;
+  border: 4px double #143A2E;
   outline: 2px solid #D68C16;
   outline-offset: -10px;
-  border-radius: 18px !important;
-  padding: 24px !important;
+  border-radius: 18px;
+  padding: 24px;
 }
 
 /* Native Switcher Theme V2 (Compass Field Stamp) */
@@ -1544,44 +1522,136 @@ h1, h2, h3, .brand-name, .section-title, .hero-h1 {
 .sw-v2 .sp-sw-foot { background: #F1E6CC; border-top: 2px solid #143A2E; }
 .sw-v2 .sp-sw-foot a { color: #143A2E; }
 
-</style>
-<style id="spv3-game-360">
+}
+
+@layer dock {
+
+/* === 6-LAYER ACCESSIBLE CARTRIDGE DOCK & TOUCH PRECISION === */
+#sp-arcade-fab {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+#sp-arcade-fab:focus-visible,
+.sp-sw-item:focus-visible,
+.sp-sw-x:focus-visible,
+.sp-sw-fs:focus-visible,
+.sp-sw-foot a:focus-visible {
+  outline: 2.5px solid var(--sp-focus-ring, #D4A037);
+  outline-offset: 2px;
+}
+.sp-sw-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sp-sw-fs {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.15s ease, transform 0.12s ease;
+}
+.sp-sw-fs:hover { opacity: 1; }
+.sp-sw-fs:active { transform: scale(0.96); }
+.sp-sw-x {
+  min-width: 32px;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sp-sw-foot.sp-sw-foot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
+}
+.sp-sw-foot.sp-sw-foot-grid a {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+}
+
+@layer responsive {
 html, body { max-width: 100vw; }
 button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: manipulation; }
 #sp-arcade-dock { padding-bottom: env(safe-area-inset-bottom, 0px); }
 @media (max-width: 390px) {
-  .topbar { padding: 8px 10px !important; gap: 6px !important; }
-  .brand-title, .brand-name { font-size: 0.95rem !important; }
-  .hud-btn { padding: 5px 8px !important; font-size: 11px !important; }
-  #sp-arcade-fab { padding: 7px 10px !important; font-size: 11px !important; }
+  .topbar { padding: 8px 10px; gap: 6px; }
+  .brand-title, .brand-name { font-size: 0.95rem; }
+  .hud-btn { padding: 5px 8px; font-size: 11px; }
+  #sp-arcade-fab { padding: 7px 10px; font-size: 11px; }
 }
-</style>
 
-<style id="bl-g2">
-
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9990;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+@media (max-width: 380px) {
+  #sp-arcade-dock {
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+    left: 10px;
+  }
+  #sp-arcade-drawer {
+    bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+    left: 10px;
+    width: calc(100vw - 20px);
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
 }
 
-/* V2 BEYOND-LIMITS: EXPEDITION ATLAS SPRING & PRINT-READY RAPOR MUMTAZ */
-.loc-card, .char-card, .btn, .nav-tab {
-  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.16s ease !important;
 }
-@media print {
-  .topbar, .nav-tabs, #sp-arcade-dock, .btn { display: none !important; }
-  #examRaporPane { border: 4px double #143A2E !important; box-shadow: none !important; }
-}
-
 </style>
+
+  <!-- SEO & Structured Data (Auto-Optimized) -->
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/">
+  <meta property="og:title" content="Game Al Muttaqin Kids V2 — Petualangan Adab & Doa Harian">
+  <meta property="og:description" content="Petualangan edukasi Islam interaktif seri ke-2 dengan tantangan adab, doa harian, dan kuis ceria santri.">
+  <meta property="og:url" content="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Game Al Muttaqin Kids V2",
+  "url": "https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/",
+  "genre": "Educational",
+  "playMode": "SinglePlayer",
+  "applicationCategory": "Game"
+}
+  </script>
+  <meta property="og:image" content="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/og-image.jpg?v=20261211" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/og-image.jpg?v=20261211" />
+  <meta property="og:site_name" content="Al Muttaqin Kids — Majelis Ta'lim Al Muttaqin" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:title" content="Game Al Muttaqin Kids V2 — Petualangan Adab & Doa Harian" />
+  <meta name="twitter:description" content="Petualangan edukasi Islam interaktif seri ke-2 dengan tantangan adab, doa harian, dan kuis ceria santri." />
+
+
+
+
 </head>
 <body>
   <canvas id="confettiCanvas"></canvas>
@@ -2027,7 +2097,7 @@ body::after {
         fallbackImg: 'assets/MAM_LOC01_MUSHOLLA_EXTFRONT_V1.2.jpg',
         thumb: 'assets/MAM_PRP_SAJADAH_V1.2.jpg',
         mentor: 'abi',
-        desc: 'Musholla kampung 1 lantai tempat shalat berjamaah, belajar adab masjid, dan kajian anak.'
+        desc: 'Musholla kampung 1 lantai tempat shalat berjamaah, belajar adab musholla, dan kajian anak.'
       },
       {
         id: 'loc2',
@@ -3534,27 +3604,89 @@ body::after {
 
 <!-- SUPER PROMPT V2.0: NATIVE ARCADE SWITCHER (V2) -->
 <div id="sp-arcade-dock" class="sw-v2">
-  <button id="sp-arcade-fab" type="button" aria-label="Buka Menu Seri Game Al-Muttaqin"
-    onclick="document.getElementById('sp-arcade-drawer').classList.toggle('open')">
-    <span class="sp-fab-dot"></span><span>ATLAS • SERI #2</span>
+  <button id="sp-arcade-fab" type="button" aria-label="Buka Menu Seri Game Al-Muttaqin" aria-expanded="false" aria-controls="sp-arcade-drawer">
+    <span class="sp-fab-dot" aria-hidden="true"></span><span>ATLAS • SERI #2</span>
   </button>
-  <div id="sp-arcade-drawer" role="dialog" aria-label="Pindah Game & Portal">
+  <div id="sp-arcade-drawer" role="dialog" aria-label="Pindah Game &amp; Portal Ekosistem">
     <div class="sp-sw-head">
       <span>SERI GAME AL-MUTTAQIN</span>
-      <button type="button" class="sp-sw-x" onclick="document.getElementById('sp-arcade-drawer').classList.remove('open')">✕</button>
+      <div class="sp-sw-actions">
+        <button type="button" id="sp-sw-fs" class="sp-sw-fs" aria-label="Mode Layar Penuh" title="Layar Penuh">⛶ Penuh</button>
+        <button type="button" class="sp-sw-x" data-sp-close="1" aria-label="Tutup Menu">✕</button>
+      </div>
     </div>
     <div class="sp-sw-list">
-      <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><div><div class="sp-sw-t">Heartopia 3D</div><div class="sp-sw-s">Bangun Rumah & Online</div></div><span class="sp-sw-go">MAIN →</span></a>
+      <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><div><div class="sp-sw-t">Heartopia 3D</div><div class="sp-sw-s">Bangun Rumah &amp; Online</div></div><span class="sp-sw-go">MAIN →</span></a>
       <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/"><div><div class="sp-sw-t">Super Hub 3D</div><div class="sp-sw-s">8-in-1 WebGL Arcade</div></div><span class="sp-sw-go">MAIN →</span></a>
-      <a class="sp-sw-item is-current" href="#" onclick="document.getElementById('sp-arcade-drawer').classList.remove('open');return false;"><div><div class="sp-sw-t">Petualangan Kampung</div><div class="sp-sw-s">Atlas & Ujian MUMTAZ</div></div><span class="sp-sw-now">AKTIF</span></a>
+      <a class="sp-sw-item is-current" href="#" aria-current="page" data-sp-close="1"><div><div class="sp-sw-t">Petualangan Kampung</div><div class="sp-sw-s">Atlas &amp; Ujian MUMTAZ</div></div><span class="sp-sw-now">AKTIF</span></a>
       <a class="sp-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/"><div><div class="sp-sw-t">Jejak Kebaikan</div><div class="sp-sw-s">Kisah Keluarga #1</div></div><span class="sp-sw-go">MAIN →</span></a>
     </div>
-    <div class="sp-sw-foot">
+    <div class="sp-sw-foot sp-sw-foot-grid">
       <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">← Portal Kids</a>
       <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">Portal Induk</a>
+      <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/daftar-ngaji.html">Daftar Ngaji</a>
+      <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/tawaquf-akbar-2027.html">Tawaquf 2027</a>
     </div>
   </div>
 </div>
 
+<script id="sp-arcade-dock-js">
+(function () {
+  var dock = document.getElementById('sp-arcade-dock');
+  var fab = document.getElementById('sp-arcade-fab');
+  var drawer = document.getElementById('sp-arcade-drawer');
+  var fsBtn = document.getElementById('sp-sw-fs');
+  if (!dock || !fab || !drawer) return;
+
+  function setOpen(next) {
+    drawer.classList.toggle('open', next);
+    fab.setAttribute('aria-expanded', next ? 'true' : 'false');
+  }
+
+  fab.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setOpen(!drawer.classList.contains('open'));
+  });
+
+  dock.querySelectorAll('[data-sp-close="1"]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      if (el.tagName === 'A') e.preventDefault();
+      setOpen(false);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (drawer.classList.contains('open') && !dock.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) {
+      setOpen(false);
+      fab.focus();
+    }
+  });
+
+  if (fsBtn) {
+    function syncFs() {
+      var active = !!document.fullscreenElement;
+      fsBtn.textContent = active ? '✕ Keluar' : '⛶ Penuh';
+      fsBtn.setAttribute('aria-label', active ? 'Keluar Mode Layar Penuh' : 'Mode Layar Penuh');
+    }
+    fsBtn.addEventListener('click', function () {
+      try {
+        if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+          document.documentElement.requestFullscreen();
+        } else if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen();
+        }
+      } catch (_) {}
+    });
+    document.addEventListener('fullscreenchange', syncFs);
+    syncFs();
+  }
+})();
+</script>
 </body>
 </html>
