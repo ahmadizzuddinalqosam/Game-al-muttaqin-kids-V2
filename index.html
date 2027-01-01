@@ -1927,7 +1927,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
           Tuliskan namamu agar tercetak di Rapor Digital Dewan Asatidz setelah selesai ujian.
         </p>
         <div>
-          <input id="childNameInput" class="name-input" type="text" maxlength="40" placeholder="Nama Santri / Anak (mis. Ahmad)" />
+          <input id="childNameInput" aria-label="Nama santri atau anak" class="name-input" type="text" maxlength="40" placeholder="Nama Santri / Anak (mis. Ahmad)" />
         </div>
         <button class="btn btn-emerald" type="button" onclick="startExam()">Mulai Ujian Bintang (10 Soal)</button>
       </div>
@@ -2037,7 +2037,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
       </p>
       <div style="background:var(--cream); padding:12px; border-radius:14px; text-align:center; margin-bottom:12px;">
         <div id="gateQuestion" style="font-size:1.25rem; font-weight:900; color:var(--emerald-deep);">7 + 5 = ?</div>
-        <input id="gateAnswer" class="name-input" type="number" inputmode="numeric" placeholder="Tulis jawaban angka" style="margin-bottom:4px;" />
+        <input id="gateAnswer" aria-label="Jawaban angka verifikasi orang tua" class="name-input" type="number" inputmode="numeric" placeholder="Tulis jawaban angka" style="margin-bottom:4px;" />
       </div>
       <div id="gateError" style="color:var(--danger); font-size:0.84rem; font-weight:800; margin-bottom:10px; display:none;">Jawaban belum tepat. Coba lagi.</div>
       <div style="display:flex; gap:10px; justify-content:flex-end;">
